@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboutus</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+         .my-navbar,  .dropdown-menu{
+            background-color: black;
+        }
+        .my-navbar, .navbar-brand,
+        .my-navbar, .nav-link,
+        .my-navbar, .dropdown-item{
+            color: white !important;
+        }
+        .back{
+            background-color: darkolivegreen;
+            transition: 1s ease;
+        }
+        .back2{
+            background-color: darkolivegreen;
+            color: white;
+            transition: 1s ease;
+        }
+    </style>
+</head>
+<body class="back">
+    <!-- ----------------------------Navbar----------------------------- -->
+    <nav class="navbar navbar-expand-lg my-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="fries.html">Fries</a></li>
+            <li><a class="dropdown-item" href="zinger burger.html">Zinger Burger</a></li>
+            <li><a class="dropdown-item" href="pizza.html">Pizaa</a></li>
+            <li><hr class="dropdown-divider"></li>
+            
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="back2">
+    <div class="paragraph">
+   <center> <h1>ABOUT US</h1></center>
+    <p class="text-center mt-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad tempore perferendis quia voluptatum dolorum eos libero soluta corrupti perspiciatis possimus molestiae eveniet esse cumque, in consequuntur officiis beatae. Odio, amet natus non sit tenetur voluptatem nulla voluptates. Iure illo rem consectetur praesentium inventore? Placeat quae obcaecati minima minus, fuga quidem, quaerat laudantium, nostrum eos alias exercitationem? Exercitationem totam inventore, consequatur mollitia dicta qui eaque vitae quisquam necessitatibus consequuntur esse nam, maxime culpa sed, nisi neque ex quo sint quaerat voluptatibus quos commodi doloremque? Impedit nesciunt mollitia quasi reprehenderit quos quo at ut ea? Molestias dolores voluptatibus consequatur officiis ipsum? Dolorum!</p>
+    <a href="" class="links">Show More</a>
+    <p class="para text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro maxime beatae cupiditate, eos delectus pariatur quod necessitatibus officia minima sapiente deleniti quos voluptatem quis, ut debitis tempora totam vel? Ducimus porro dolorum ratione at, excepturi ipsa ipsum impedit cumque odit praesentium ex quas amet optio sed mollitia non provident! Maxime quas vitae molestias tempora dolores dolore, dignissimos voluptatum asperiores consequatur blanditiis et est? Dolorem magni iste nostrum soluta dignissimos animi quod provident. Hic magnam temporibus nemo. Vel eaque dolores, repellat deserunt nobis sit, sed provident optio similique natus vitae earum suscipit. Sed soluta officiis, nostrum error consequuntur sunt iste aliquam?</p>
+    </div>
+    </div>
+    <script src="jquery-3.7.1 (1).js"></script>
+    <script>
+        // $(document).ready(function () {
+        //     $(".theme").click(function () {
+        //         $("body").toggleClass("back2")
+        //     })
+        // })
+        $(document).ready(function () {
+            $(".links").click(function () {
+                event.preventDefault();
+                $(".para").empty();
+            })
+        })
+    </script>
+ 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
